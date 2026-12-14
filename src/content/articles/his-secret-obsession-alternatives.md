@@ -9,6 +9,14 @@ category: "Program Reviews"
 image: "images/og/his-secret-obsession-alternatives.png"
 reviewKey: "hso"
 verdictExtra: "You want proven help with serious conflict (counseling), a free start (books and articles), or you're focused on an ex rather than a current relationship (see Relationship Rewrite below)."
+offerBox:
+  title: "The benchmark: His Secret Obsession"
+  secondaryOfferKey: "rewrite"
+  quickTake:
+    - "**Short answer:** His Secret Obsession suits a basically healthy relationship if you like concrete scripts and examples."
+    - "**Relationship Rewrite** (same author) is aimed at a relationship that's gone cold or recently ended."
+    - "**Free articles and books** are a good place to start; **counseling** fits repeated conflict or trust issues."
+    - "**Not for any program:** a relationship with fear or control. Reach out for support first."
 faqs:
   - question: "What is the best alternative to His Secret Obsession?"
     answer: "It depends on the problem. For everyday distance in a healthy relationship, a well-reviewed relationship book from the library covers similar ground for free. For repeated arguments, cheating or a relationship that feels stuck, a licensed couples or individual therapist is the stronger choice. If your relationship has already ended and you're both still in contact, the same author's Relationship Rewrite Method is aimed at that situation."
@@ -86,6 +94,8 @@ His Secret Obsession is one of the best-selling relationship programs for women,
 **Watch out for:** It costs more per session than a program costs in total, and it may take a few tries to find a good fit. Ask about sliding-scale fees, check whether your health insurance covers it, and see if your employer offers free sessions through an employee assistance program.
 
 **Choose counseling if** there's been cheating, constant conflict, or anxiety that affects your daily life. And if you ever feel afraid of a partner, contact the National Domestic Violence Hotline (1-800-799-7233, or text START to 88788) rather than any program.
+
+<!-- scores -->
 
 ## When His Secret Obsession Is Still the Better Choice
 

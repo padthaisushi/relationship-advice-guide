@@ -8,6 +8,13 @@ offerKey: "primary"
 category: "Program Reviews"
 image: "images/og/his-secret-obsession-review.png"
 reviewKey: "hso"
+offerBox:
+  quickTake:
+    - "**What it is:** a downloadable program by relationship coach James Bauer, built around the \"hero instinct\"."
+    - "**Sound core:** specific appreciation, asking for help and respecting his competence, ideas that fit relationship research."
+    - "**Good fit:** dating someone new, or a basically healthy relationship where you want fresh, concrete ideas."
+    - "**Not for:** infidelity, serious conflict, or any fear or control. Those call for counseling or support."
+    - "**Low-risk look:** one payment of $49, and 60 days to decide whether it's useful to you."
 faqs:
   - question: "Is His Secret Obsession legit?"
     answer: "It's a real digital product from James Bauer's company (Be Irresistible / Blink Publishing), sold through ClickBank, a long-running marketplace for downloadable products. When we checked on 2026-12-14, the checkout page showed a one-time price of $49 and a 60-day money-back guarantee. \"Legit\" doesn't mean the sales page claims are true, though. No program can guarantee how a specific man will feel, and the seller's own fine print says results vary."
@@ -54,15 +61,6 @@ Strip away the marketing, and the central advice is sensible:
 
 None of this is secret, and you can find similar ideas in good books on relationships and in our free guide to [communication habits that keep relationships strong](/relationship-advice-guide/articles/communication-tips-for-lasting-relationships/). What a paid program can add is structure and examples, if you like learning that way.
 
-## What to Be Skeptical Of
-
-- **"Guaranteed" outcomes.** The sales page says: "I guarantee you that within 60 days, the man of your choice will see you as his other half." Nobody can guarantee another person's feelings. The actual guarantee is a refund, which is a different thing.
-- **"A biological drive stronger than hunger, thirst and sex combined."** There's no research behind this. "Hero instinct" is a marketing term, not a psychological concept.
-- **Unsourced numbers.** "99% of women and men don't even know it exists" and "in 99% of cases" have no source.
-- **Inflated "original" prices.** The page walks the price from $197 to $97 to $49 and calls it a 76% discount that saves you $150. The math is slightly off ($197 minus $49 is $148, about 75%), and there's no sign the program has ever sold for $197.
-- **The pursuit-and-capture framing.** Phrases like becoming his "obsession" and an "emotional addiction" sell well, but healthy relationships aren't built on one person engineering the other's feelings. Take the appreciation advice and leave the framing.
-- **Stories we can't check.** Client stories and the "recent customers" list on the presentation page are marketing. The fine print says names are always changed.
-
 ## Who It's For (and Who Should Skip It)
 
 **It may suit you if:**
@@ -96,6 +94,17 @@ We checked these on 2026-12-14 through direct addresses, not an affiliate link:
 | Fine print | "Results can vary, this information is not a substitute for personalized help from a licensed professional." |
 
 There was no subscription or add-on in the cart when we checked. Prices on sales pages change, so check the total on the checkout page before you pay.
+
+<!-- scores -->
+
+## What to Be Skeptical Of
+
+- **"Guaranteed" outcomes.** The sales page says: "I guarantee you that within 60 days, the man of your choice will see you as his other half." Nobody can guarantee another person's feelings. The actual guarantee is a refund, which is a different thing.
+- **"A biological drive stronger than hunger, thirst and sex combined."** There's no research behind this. "Hero instinct" is a marketing term, not a psychological concept.
+- **Unsourced numbers.** "99% of women and men don't even know it exists" and "in 99% of cases" have no source.
+- **Inflated "original" prices.** The page walks the price from $197 to $97 to $49 and calls it a 76% discount that saves you $150. The math is slightly off ($197 minus $49 is $148, about 75%), and there's no sign the program has ever sold for $197.
+- **The pursuit-and-capture framing.** Phrases like becoming his "obsession" and an "emotional addiction" sell well, but healthy relationships aren't built on one person engineering the other's feelings. Take the appreciation advice and leave the framing.
+- **Stories we can't check.** Client stories and the "recent customers" list on the presentation page are marketing. The fine print says names are always changed.
 
 ## Free Alternatives Worth Trying First
 

@@ -8,6 +8,13 @@ offerKey: "rewrite"
 category: "Program Reviews"
 image: "images/og/relationship-rewrite-review.png"
 reviewKey: "rewrite"
+offerBox:
+  quickTake:
+    - "**What it is:** James Bauer's program for a relationship that's gone cold or recently ended."
+    - "**Sound core:** more positive moments than negative ones (Gottman's 5-to-1 ratio), honest compliments, healthy boundaries."
+    - "**Good fit:** you're still together or in friendly contact, and things have become distant."
+    - "**Not for:** a situation where he has clearly ended things or asked for space. Respect that first."
+    - "**Low-risk look:** $47 once, with 60 days to ask for a refund."
 faqs:
   - question: "Is the Relationship Rewrite Method legit?"
     answer: "It's a real digital product from James Bauer's company (Blink Publishing), sold through ClickBank. When we checked on 2026-12-14, the checkout page showed a one-time price of $47 and a 60-day money-back guarantee. That makes it a legitimate purchase, but not a legitimate promise: the sales page says it works \"almost 100% of the time\" and can make a man chase you even if he's seeing someone else, and no program can guarantee that."
@@ -52,14 +59,6 @@ The page also explains the method through dopamine, the brain chemical linked to
 - **Boundaries.** The page frames "scarcity" as setting healthy boundaries and building self-esteem, which is better advice than chasing.
 - **Authenticity.** The page says the method only works if there's genuine feeling on both sides. That's honest, and it also limits what the method can do.
 
-## What to Be Skeptical Of
-
-- **"Almost 100% of the time."** No relationship approach has a success rate like that, and the page gives no data.
-- **"FORCE him to chase you" and a "hypnotic spell".** You can't force another adult's feelings, and advice built on that idea can lead you to ignore a clear no.
-- **"Even if he's already seeing another woman."** This promise sells hope at the most painful moment. It isn't something a program can deliver.
-- **Dopamine "rewriting the past".** Positive experiences do shape how people feel about each other, but the page's version, where your words override old memories, goes well beyond the science.
-- **Anchor prices and pressure.** The page says it won't charge $497, $197 or $97, and the presentation page showed "5180 people are watching right now". There's no way to check either.
-
 ## Who It's For (and Who Should Skip It)
 
 **It may suit you if:**
@@ -91,6 +90,16 @@ We checked these on 2026-12-14 through direct addresses, not an affiliate link:
 | On your statement | CLKBANK*BEIRRESISTIBLE |
 
 There was no subscription or add-on in the cart when we checked. Always check the total on the checkout page.
+
+<!-- scores -->
+
+## What to Be Skeptical Of
+
+- **"Almost 100% of the time."** No relationship approach has a success rate like that, and the page gives no data.
+- **"FORCE him to chase you" and a "hypnotic spell".** You can't force another adult's feelings, and advice built on that idea can lead you to ignore a clear no.
+- **"Even if he's already seeing another woman."** This promise sells hope at the most painful moment. It isn't something a program can deliver.
+- **Dopamine "rewriting the past".** Positive experiences do shape how people feel about each other, but the page's version, where your words override old memories, goes well beyond the science.
+- **Anchor prices and pressure.** The page says it won't charge $497, $197 or $97, and the presentation page showed "5180 people are watching right now". There's no way to check either.
 
 ## Before You Buy: Is Reconnecting the Right Goal?
 
