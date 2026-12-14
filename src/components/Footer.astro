@@ -1,0 +1,36 @@
+---
+const year = new Date().getFullYear();
+const base = import.meta.env.BASE_URL;
+---
+<footer>
+  <p class="safety">
+    If you feel unsafe in your relationship, you deserve support. In the US, the National Domestic Violence Hotline is
+    free and confidential: call 1-800-799-7233 or text START to 88788. In an emergency, call 911.
+  </p>
+  <p>&copy; {year} Relationship Compass. All rights reserved.</p>
+  <p class="footer-links">
+    <a href={`${base}about/`}>About</a> &middot;
+    <a href={`${base}how-we-review/`}>Editorial Policy &amp; How We Review</a> &middot;
+    <a href={`${base}privacy/`}>Privacy & Affiliate Disclosure</a>
+  </p>
+</footer>
+
+<style>
+  footer {
+    max-width: 780px;
+    margin: 2rem auto 0;
+    padding: 1.5rem;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-muted);
+    font-size: 0.85rem;
+  }
+  footer a {
+    color: var(--color-muted);
+  }
+  .safety {
+    background: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 0.6rem 0.9rem;
+  }
+</style>

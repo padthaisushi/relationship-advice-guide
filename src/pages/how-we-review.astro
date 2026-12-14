@@ -1,0 +1,89 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout
+  title="Editorial Policy & How We Review"
+  description="How Relationship Compass writes advice and reviews relationship programs: what we check, how scores are calculated, and how we disclose programs we haven't used."
+>
+  <Header />
+  <main>
+    <h1>Editorial Policy &amp; How We Review</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+    <p>
+      This page explains how we write our relationship guides and how we review paid relationship programs, such
+      as our <a href={`${base}articles/his-secret-obsession-review/`}>His Secret Obsession review</a> and our
+      <a href={`${base}articles/relationship-rewrite-review/`}>Relationship Rewrite Method review</a>, and what
+      our scores do and don't mean.
+    </p>
+
+    <h2>Our editorial standards</h2>
+    <ul>
+      <li><strong>No guaranteed results.</strong> No phrase, text or program can make a specific person love you, commit or come back. We don't write as if one could, and we point it out when a sales page does.</li>
+      <li><strong>No fake experiences.</strong> We don't invent first-person stories, client cases or reader testimonials.</li>
+      <li><strong>Research in plain language.</strong> When we mention research, such as John Gottman's work on how couples handle conflict, we name the source and describe it without stretching it.</li>
+      <li><strong>Healthy over "winning".</strong> We prefer advice that works for both people: clear communication, respect, and the option to walk away.</li>
+      <li><strong>Safety first.</strong> Advice about texting or getting closer never applies to a relationship with fear, control, threats or violence. We say this in the articles where it matters most.</li>
+    </ul>
+
+    <h2>Research-based reviews, labeled as such</h2>
+    <p>
+      Our current reviews are <strong>research-based</strong>. We haven't bought and used the programs, and every
+      review says this near the top. We don't quote the success stories on sales pages, because we can't check
+      them, and in at least one case the seller's own fine print says its stories may be combined from several
+      experiences.
+    </p>
+
+    <h2>What we check</h2>
+    <ul>
+      <li>
+        <strong>The official sales page,</strong> opened through its direct address rather than an affiliate link,
+        including the text version of video sales letters where one exists.
+      </li>
+      <li>
+        <strong>The checkout page,</strong> for the price you'd actually pay and the refund terms. We don't
+        complete a purchase. Each review shows the date we checked ("Price checked").
+      </li>
+      <li><strong>The seller's claims,</strong> such as success rates, "scientific" explanations and "original" prices, and whether they hold up.</li>
+      <li><strong>The fine print,</strong> such as disclaimers about results and professional help.</li>
+    </ul>
+
+    <h2>How scores work</h2>
+    <ul>
+      <li>We rate each program on six criteria from 0 to 10: soundness of the core idea, ease of applying, value for the price, guarantee and support, sales page honesty, and respect for both partners.</li>
+      <li>The overall score is the <strong>simple average</strong> of those criteria, rounded to one decimal place. We show every criterion with a short reason, so you can weigh them differently.</li>
+      <li>Because we haven't used the program, <strong>we cap each criterion at 8</strong>. A research-based review can't earn the top marks a hands-on test could.</li>
+      <li>Guaranteed outcomes, unsourced statistics, inflated "original" prices and pressure tactics lower the "sales page honesty" score. They never raise any other score.</li>
+      <li>We don't score alternatives we haven't checked in the same way. Comparison articles describe them without made-up numbers.</li>
+    </ul>
+
+    <h2>Affiliate links and independence</h2>
+    <p>
+      We earn a commission if you buy through some links, at no extra cost to you. The commission is the same
+      whatever score we give. Every review includes a "who should skip it" section and free alternatives.
+      Affiliate links are marked as sponsored. More in our
+      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a>.
+    </p>
+
+    <h2>Keeping reviews current</h2>
+    <p>
+      Sales pages change often. We recheck prices and guarantees from time to time and update the
+      "Price checked" and "Updated" dates when we do. Always confirm the price at checkout.
+    </p>
+
+    <p>
+      Who we are and what the site is for: <a href={`${base}about/`}>About Relationship Compass</a>.
+    </p>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>

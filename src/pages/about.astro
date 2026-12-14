@@ -1,0 +1,67 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+const base = import.meta.env.BASE_URL;
+---
+<BaseLayout
+  title="About Relationship Compass"
+  description="Who writes Relationship Compass, what the site is for, how we write our relationship guides, and how we disclose reviews of programs we haven't used."
+>
+  <Header />
+  <main>
+    <h1>About Relationship Compass</h1>
+    <p class="updated">Last updated: December 14, 2026</p>
+
+    <h2>What this site is for</h2>
+    <p>
+      Relationship Compass is a small, independent site with calm, practical relationship advice for women in
+      the US: what to do when he stops texting, how to bring up where things are going, how couples who last
+      actually talk to each other, and how to think clearly after a breakup. We also review paid relationship
+      programs, and we're direct about which sales-page claims to ignore.
+    </p>
+
+    <h2>Who writes it</h2>
+    <p>
+      Articles are written and edited by the <strong>Relationship Compass Editorial Team</strong>. We are not
+      licensed therapists, counselors or doctors, and nothing here is a substitute for professional help. Where
+      research exists, for example on how couples handle conflict, we describe it in plain language and say
+      where it comes from. Where it doesn't, we say that too.
+    </p>
+
+    <h2>How we write our guides</h2>
+    <ul>
+      <li><strong>No invented stories.</strong> We don't write "my friend Rachel tried this and he proposed" stories, fake reader success stories, or testimonials we can't check.</li>
+      <li><strong>No guaranteed outcomes.</strong> You can't control another person's feelings, and we won't pretend a text, phrase or program can. We focus on what you can do: communicate clearly, protect your well-being, and make good decisions.</li>
+      <li><strong>Respect for both people.</strong> We don't publish advice built on manipulation, jealousy games or ignoring someone's clear "no".</li>
+      <li><strong>Safety comes first.</strong> If a relationship involves fear, control, threats or violence, no dating advice applies. Our footer lists the National Domestic Violence Hotline (1-800-799-7233, or text START to 88788).</li>
+      <li><strong>Updated when things change.</strong> Articles we've reviewed again show an "Updated" date at the top.</li>
+    </ul>
+
+    <h2>Reviews of programs we haven't used</h2>
+    <p>
+      Our current reviews cover paid programs we haven't bought and used. Every review says so near the top,
+      the score is labeled as research-based, and we only report what we could confirm from the official sales
+      and checkout pages. Our <a href={`${base}how-we-review/`}>Editorial Policy &amp; How We Review</a> page
+      explains the method and how scores are calculated.
+    </p>
+
+    <h2>How the site makes money</h2>
+    <p>
+      Some links on this site are affiliate links, including links to His Secret Obsession and the Relationship
+      Rewrite Method through ClickBank. If you buy through one, we may earn a commission at no extra cost to
+      you. The commission is the same whatever score we give, and every review lists who should skip the
+      product. Affiliate links are marked as sponsored. See our
+      <a href={`${base}privacy/`}>Privacy &amp; Affiliate Disclosure</a> for details.
+    </p>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<style>
+  .updated {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+  }
+</style>

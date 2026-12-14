@@ -1,0 +1,125 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  image?: string;
+}
+
+const base = import.meta.env.BASE_URL;
+const { title, description, image } = Astro.props;
+// 記事ごとの画像がないときはサイト共通の OGP 画像（scripts/make-og-images.py --default で生成）
+const ogImage = new URL(image ?? `${base}images/og/default.png`, Astro.site);
+const siteName = "Relationship Compass";
+// GoatCounter: このサイト専用のサイトコードはまだない（作成にはログインが必要）。
+// 当面は既存アカウントのコード（犬サイトと同じ masashi55kg）に送り、パス /relationship-advice-guide/ で区別する。
+// 専用コード（例: masashi55kg-relationship）を作ったら、この1行を書き換える。
+const goatcounterEndpoint = "https://masashi55kg.goatcounter.com/count";
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+// 検索結果で切れないよう、サイト名を付けると60文字を超える場合はサイト名を省く
+const fullTitle = `${title} | ${siteName}`.length <= 60 ? `${title} | ${siteName}` : title;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-site-verification" content="Hz6vTOue550skMWfDb3bPMjw4J5Y1XKHwOuoCk0CaWA" />
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="canonical" href={canonicalURL} />
+
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={ogImage} />
+    {image && <meta property="og:image:alt" content={title} />}
+    <meta property="og:site_name" content={siteName} />
+
+    <meta name="twitter:card" content={image ? "summary_large_image" : "summary"} />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    {image && <meta name="twitter:image" content={ogImage} />}
+
+    <script
+      data-goatcounter={goatcounterEndpoint}
+      async
+      src="//gc.zgo.at/count.js"
+    ></script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
+
+<style is:global>
+  :root {
+    color-scheme: light;
+    --color-bg: #fbf6f4;
+    --color-text: #2e1f2a;
+    --color-accent: #a23b5a;
+    --color-muted: #6e5a66;
+    --color-border: #ecdce0;
+    --color-card-bg: #fffdfd;
+
+    --cat-texting-dating-bg: #fbe3ea;
+    --cat-texting-dating-text: #8f2f4c;
+    --cat-communication-bg: #e6e4f5;
+    --cat-communication-text: #4b4590;
+    --cat-breakups-exes-bg: #f3e6dc;
+    --cat-breakups-exes-text: #7a4a2a;
+    --cat-program-reviews-bg: #e2eeea;
+    --cat-program-reviews-text: #2f6655;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    background: var(--color-bg);
+    color: var(--color-text);
+    line-height: 1.6;
+  }
+  main {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 1.5rem;
+  }
+  a {
+    color: var(--color-accent);
+  }
+  h1, h2, h3 {
+    line-height: 1.25;
+  }
+
+  .badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 0.2rem 0.55rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .badge--texting-dating {
+    background: var(--cat-texting-dating-bg);
+    color: var(--cat-texting-dating-text);
+  }
+  .badge--communication {
+    background: var(--cat-communication-bg);
+    color: var(--cat-communication-text);
+  }
+  .badge--breakups-exes {
+    background: var(--cat-breakups-exes-bg);
+    color: var(--cat-breakups-exes-text);
+  }
+  .badge--program-reviews {
+    background: var(--cat-program-reviews-bg);
+    color: var(--cat-program-reviews-text);
+  }
+</style>

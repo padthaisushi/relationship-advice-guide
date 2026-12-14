@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://padthaisushi.github.io/relationship-advice-guide/sitemap-index.xml
