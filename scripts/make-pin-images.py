@@ -71,6 +71,26 @@ SITES = {
                 "How to decide honestly, what no contact is really for, and what to say",
                 "Decision guide + examples",
             ),
+            "his-secret-obsession-vs-relationship-rewrite": (
+                "His Secret Obsession or Relationship Rewrite: Which Fits?",
+                "Same author, two situations. Prices, scores and who each fits",
+                "Side-by-side comparison",
+            ),
+            "mixed-signals-from-a-guy": (
+                "Mixed Signals From a Guy",
+                "Why he's hot and cold, which patterns matter, and how to ask without playing games",
+                "Reasons + what to say",
+            ),
+            "how-to-stop-overthinking-in-a-relationship": (
+                "How to Stop Overthinking Your Love Life",
+                "Tell a real concern from an anxious spiral, calm the loop, and ask instead of guessing",
+                "5 ways to calm the spiral",
+            ),
+            "how-to-rebuild-trust-in-a-relationship": (
+                "How to Rebuild Trust in a Relationship",
+                "What each partner needs to do, how long it takes, and when to get help",
+                "Realistic step-by-step guide",
+            ),
         },
     },
 }

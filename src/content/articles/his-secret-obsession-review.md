@@ -115,7 +115,7 @@ If you'd rather not spend money yet, the most useful ideas in the program are av
 - Use a calm conversation to ask [where the relationship is going](/relationship-advice-guide/articles/how-to-ask-where-the-relationship-is-going/), rather than trying to read signals
 - Borrow a well-reviewed relationship book from your library, especially one based on couples research
 
-For a fuller list, including books, counseling and other programs, see our [His Secret Obsession alternatives](/relationship-advice-guide/articles/his-secret-obsession-alternatives/) guide.
+For a fuller list, including books, counseling and other programs, see our [His Secret Obsession alternatives](/relationship-advice-guide/articles/his-secret-obsession-alternatives/) guide. If you're deciding between this and the same author's Relationship Rewrite Method, our [His Secret Obsession vs Relationship Rewrite](/relationship-advice-guide/articles/his-secret-obsession-vs-relationship-rewrite/) comparison shows which situation each one fits.
 
 ## How We Evaluated It
 

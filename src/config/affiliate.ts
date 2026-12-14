@@ -3,6 +3,7 @@
 // ホップリンクは affiliate/vendor 指定の形式（暗号化ホップリンクは ClickBank 管理画面で発行。切り替えるときは url を書き換えるだけ）。
 // 2026-12-14 に転送先を確認: HISSECRET → hissecretobsession.com/freepresentation.php、REWRITEHIM → relationshiprewritemethod.com/1/。
 // どちらも転送先の決済リンクに aff=masashi55k が付くことを確認済み。
+// 2026-12-15 に決済ページで価格を再確認（HSO $49.00 / RR $47.00、一回払い、60日返金、カートに追加商品なし）。HSO の決済リンクは静的HTMLでは aff=hso で、ClickBank の hop.min.js がブラウザ側でアフィリエイトを付ける。
 
 export interface AffiliateOffer {
   name: string;
@@ -73,7 +74,7 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
       price: "$49 one-time payment",
       priceShort: "$49 one-time",
       guarantee: "60-day money-back, via ClickBank",
-      priceChecked: "2026-12-14",
+      priceChecked: "2026-12-15",
       checkedWhere: "the official checkout page",
       unusedNote: "Research-based review: we haven't bought or used the program.",
       altLead: "In a current relationship rather than after a breakup?",
@@ -113,7 +114,7 @@ export const affiliateOffers: Record<string, AffiliateOffer> = {
       price: "$47 one-time payment",
       priceShort: "$47 one-time",
       guarantee: "60-day money-back, via ClickBank",
-      priceChecked: "2026-12-14",
+      priceChecked: "2026-12-15",
       checkedWhere: "the official checkout page",
       unusedNote: "Research-based review: we haven't bought or used the program.",
       altLead: "Focused on an ex, or a relationship that's gone cold?",

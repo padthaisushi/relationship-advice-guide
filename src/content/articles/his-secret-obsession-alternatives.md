@@ -59,7 +59,7 @@ His Secret Obsession is one of the best-selling relationship programs for women,
 
 **Good points:** Same author, different focus. It's built around increasing positive interactions (it cites the 5-to-1 ratio from John Gottman's couples research), compliments, reciprocity and boundaries. It suits situations where things have become distant or recently ended but you're still in friendly contact.
 
-**Watch out for:** Its sales page claims it works "almost 100% of the time" and can make him chase you even if he's seeing someone else. We scored it **5.4/10**. If he has clearly ended things or asked for space, no program is the answer. Full details in our [Relationship Rewrite Method review](/relationship-advice-guide/articles/relationship-rewrite-review/).
+**Watch out for:** Its sales page claims it works "almost 100% of the time" and can make him chase you even if he's seeing someone else. We scored it **5.4/10**. If he has clearly ended things or asked for space, no program is the answer. Full details in our [Relationship Rewrite Method review](/relationship-advice-guide/articles/relationship-rewrite-review/). For the two programs side by side, see [His Secret Obsession vs Relationship Rewrite](/relationship-advice-guide/articles/his-secret-obsession-vs-relationship-rewrite/).
 
 **Choose it if** the problem is distance and tension rather than a clear ending, and both of you are open to trying again.
 

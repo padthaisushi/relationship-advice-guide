@@ -110,7 +110,7 @@ An ex-back program is only useful if getting back together is good for both of y
 3. **What would be different this time?** If nothing about the situation has changed, the same problems usually come back.
 4. **How are you doing?** Sleep, friends, work and routines matter more right now than any script.
 
-Our guide on [whether to text your ex](/relationship-advice-guide/articles/should-you-text-your-ex/) walks through these questions in more detail. If things haven't ended but he's pulling back, see [signs he's losing interest](/relationship-advice-guide/articles/signs-hes-losing-interest/).
+Our guide on [whether to text your ex](/relationship-advice-guide/articles/should-you-text-your-ex/) walks through these questions in more detail. If things haven't ended but he's pulling back, see [signs he's losing interest](/relationship-advice-guide/articles/signs-hes-losing-interest/). If you're still together and choosing between this and His Secret Obsession, our [side-by-side comparison](/relationship-advice-guide/articles/his-secret-obsession-vs-relationship-rewrite/) explains which situation each one is written for.
 
 ## How We Evaluated It
 
