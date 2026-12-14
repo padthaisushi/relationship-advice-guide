@@ -22,7 +22,8 @@ echo "pushed dist to gh-pages (main@$SHA)"
 
 # IndexNow（Bing など）へ全URLを通知。失敗してもデプロイは成功扱い。
 if [ "${SKIP_INDEXNOW:-0}" != "1" ]; then
-  KEY=$(basename public/*.txt .txt | grep -E '^[0-9a-f]{32}$' | head -1)
+  # public/ には robots.txt などもあるので、32桁の16進のファイル名だけを拾う（basename に複数渡すと失敗する）
+  KEY=$(for f in public/*.txt; do basename "$f" .txt; done | grep -E '^[0-9a-f]{32}$' | head -1)
   BASE=https://padthaisushi.github.io/relationship-advice-guide
   URLS=$(grep -o '<loc>[^<]*</loc>' dist/sitemap-0.xml | sed 's/<[^>]*>//g' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
   curl -sS -o /dev/null -w 'IndexNow HTTP %{http_code}\n' -X POST https://api.indexnow.org/indexnow \
