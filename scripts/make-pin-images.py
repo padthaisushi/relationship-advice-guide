@@ -91,6 +91,16 @@ SITES = {
                 "What each partner needs to do, how long it takes, and when to get help",
                 "Realistic step-by-step guide",
             ),
+            "signs-hes-serious-about-you": (
+                "Signs He's Really Serious About You",
+                "The everyday signs that matter, the big gestures that prove less, and how to ask",
+                "8 signs + what to say",
+            ),
+            "long-distance-relationship-tips": (
+                "Long-Distance Relationship Tips That Help",
+                "Agree on a rhythm, plan visits, handle jealousy, and talk about closing the gap",
+                "Habits that keep you close",
+            ),
         },
     },
 }
