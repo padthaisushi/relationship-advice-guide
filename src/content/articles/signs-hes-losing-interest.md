@@ -90,7 +90,7 @@ Then listen. You might hear about stress you didn't know about. You might hear t
 - **Don't try to make him jealous.** It may get a reaction, but it erodes trust.
 - **Don't play hard to get as a strategy.** Pulling away to see if he chases turns the relationship into a game neither of you can win.
 - **Don't monitor his phone or accounts.** If trust has broken down that far, that's the conversation to have.
-- **Don't rely on a "magic phrase".** Some programs promise specific words that will make a man devoted again. Kind, appreciative communication genuinely helps relationships, but no phrase can override someone's feelings. If you're curious about one of these programs, our [His Secret Obsession review](/relationship-advice-guide/articles/his-secret-obsession-review/) sorts the useful parts from the hype.
+- **Don't rely on a "magic phrase".** Some programs promise specific words that will make a man devoted again. Kind, appreciative communication genuinely helps relationships, but no phrase can override someone's feelings. If you're curious about one of these programs, our [His Secret Obsession review](/relationship-advice-guide/articles/his-secret-obsession-review/) sorts the useful parts from the hype. Our guide to [His Secret Obsession alternatives](/relationship-advice-guide/articles/his-secret-obsession-alternatives/) covers other routes, including books and couples counseling.
 
 ## When the Distance Is About Something Bigger
 
