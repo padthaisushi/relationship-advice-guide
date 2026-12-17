@@ -19,7 +19,7 @@ faqs:
     answer: "You can't control his feelings, and any advice that promises to is overselling. What you can do is bring warmth, appreciation and honest communication to the relationship, and see whether he meets you there. If he doesn't over a few weeks, that's an answer worth taking seriously."
 ---
 
-He used to plan dates and text good morning. Lately he seems further away, and you can't tell whether something's wrong or you're overthinking it. This guide helps you separate the normal settling of a relationship from real distance, and gives you a way to talk about it that doesn't feel like an accusation.
+He used to plan dates and text good morning. Lately he seems further away, and you can't tell whether something's wrong or you're overthinking it. This guide helps you separate the normal settling of a relationship from real distance, and gives you a way to talk about it that doesn't feel like an accusation. If he has already told you he wants time apart, read [what to do when he says he needs space](/relationship-advice-guide/articles/when-he-says-he-needs-space/) instead.
 
 One thing to hold onto: **you can't read his mind from his behavior alone, and you don't have to.** The goal isn't to decode him. It's to notice what's changed and then ask.
 

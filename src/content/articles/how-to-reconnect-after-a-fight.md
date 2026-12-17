@@ -102,7 +102,7 @@ Appreciation works best when it's sincere and goes both ways. If you like struct
 Silence after a fight is hard to sit with. Try this before you assume the worst:
 
 1. **Send one clear, kind message.** "I'm here when you're ready to talk. I'd like to do it by tomorrow night if we can."
-2. **Then leave space.** A string of follow-ups adds pressure and rarely brings the answer sooner. Our guide on [what to do when he doesn't text back](/relationship-advice-guide/articles/what-to-do-when-he-doesnt-text-back/) can help with the waiting.
+2. **Then leave space.** A string of follow-ups adds pressure and rarely brings the answer sooner. Our guide on [what to do when he doesn't text back](/relationship-advice-guide/articles/what-to-do-when-he-doesnt-text-back/) can help with the waiting. If he has asked for time apart, see [what to do when he says he needs space](/relationship-advice-guide/articles/when-he-says-he-needs-space/).
 3. **Talk about the silence itself later.** "When we go days without speaking, I feel shut out. Could we agree to check in within a day?"
 
 Don't go quiet to teach him a lesson, try to make him jealous, or threaten to leave when you don't mean it. Those moves may get a reaction, but they make the next fight worse.
