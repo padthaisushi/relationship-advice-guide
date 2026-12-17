@@ -89,7 +89,7 @@ Agree on a signal that means "I need a break." Take at least 20 minutes, do some
 
 Every couple fights. What matters is **repair**: the small attempts to de-escalate or reconnect. A joke, a hand on the arm, "I'm sorry, that came out wrong," or "Can we start over?"
 
-Repair attempts work best when both people learn to accept them, even if they're clumsy. If he makes an awkward attempt to lighten things, meeting him halfway usually does more good than insisting on finishing the point.
+Repair attempts work best when both people learn to accept them, even if they're clumsy. If he makes an awkward attempt to lighten things, meeting him halfway usually does more good than insisting on finishing the point. Our guide on [how to reconnect after a fight](/relationship-advice-guide/articles/how-to-reconnect-after-a-fight/) goes through the hours and days afterward step by step.
 
 ## 8. Have a Weekly Check-In
 

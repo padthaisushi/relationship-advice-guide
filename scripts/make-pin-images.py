@@ -96,6 +96,11 @@ SITES = {
                 "The everyday signs that matter, the big gestures that prove less, and how to ask",
                 "8 signs + what to say",
             ),
+            "how-to-reconnect-after-a-fight": (
+                "How to Reconnect After a Fight",
+                "Calm down, apologize well, and talk about the real issue",
+                "6 steps + what to say",
+            ),
             "long-distance-relationship-tips": (
                 "Long-Distance Relationship Tips That Help",
                 "Agree on a rhythm, plan visits, handle jealousy, and talk about closing the gap",

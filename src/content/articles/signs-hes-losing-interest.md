@@ -64,7 +64,7 @@ There's no single reason, and only he can tell you which one, if any, applies:
 
 - **Stress elsewhere:** work, money, family or health. Many people withdraw from everyone when overwhelmed.
 - **Uncertainty about the relationship:** he may be unsure what he wants and avoid the conversation.
-- **Unresolved conflict:** a disagreement that was never really settled can turn into distance.
+- **Unresolved conflict:** a disagreement that was never really settled can turn into distance. If that sounds familiar, see [how to reconnect after a fight](/relationship-advice-guide/articles/how-to-reconnect-after-a-fight/).
 - **Feeling criticized or unappreciated:** people pull back from situations where they feel they can't do anything right. Relationship researchers have found that criticism and defensiveness are among the strongest predictors of couples drifting apart.
 - **Losing interest:** sometimes, honestly, that's what it is. It hurts, but knowing is better than months of guessing.
 
