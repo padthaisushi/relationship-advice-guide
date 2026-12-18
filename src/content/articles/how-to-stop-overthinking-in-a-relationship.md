@@ -29,7 +29,7 @@ Overthinking usually grows from two things together: **something matters a lot, 
 
 Your mind tries to reduce uncertainty by searching for clues and predicting what will happen. The trouble is that small clues (reply times, punctuation, a quiet mood) don't carry much information, so the search never feels finished. You think more, and feel worse.
 
-Past experiences add to this. If you've been left without explanation, cheated on, or grew up in a home where affection was unpredictable, your mind may be quicker to look for warning signs. Psychologists describe this as an anxious attachment pattern: a stronger need for closeness and reassurance, and more sensitivity to signs of distance. It isn't a flaw. It's a learned way of protecting yourself, and it can change.
+Past experiences add to this. If you've been left without explanation, cheated on, or grew up in a home where affection was unpredictable, your mind may be quicker to look for warning signs. Psychologists describe this as an anxious attachment pattern: a stronger need for closeness and reassurance, and more sensitivity to signs of distance. It isn't a flaw. It's a learned way of protecting yourself, and it can change. Our guide to [anxious attachment in relationships](/relationship-advice-guide/articles/anxious-attachment-in-relationships/) looks at that longer pattern and how to feel more secure over time.
 
 ## Real Concern or Anxious Spiral?
 

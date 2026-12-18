@@ -103,6 +103,8 @@ If unanswered texts send you into a spiral, you're not alone. Waiting for a repl
 - **Talk to a friend** who'll be honest with you, not one who'll help you analyze his punctuation.
 - **Consider counseling** if relationship anxiety is affecting your sleep, work or mood. It's common and very treatable.
 
+If this kind of worry shows up in every relationship, not just this one, our guide to [anxious attachment](/relationship-advice-guide/articles/anxious-attachment-in-relationships/) explains the pattern and how to ask for reassurance in ways that help.
+
 If you're in a relationship that's basically good and want ideas for warmer, easier communication over time, our guide to [communication habits that keep relationships strong](/relationship-advice-guide/articles/communication-tips-for-lasting-relationships/) is a good next read. Some readers also look at structured programs. Our [His Secret Obsession review](/relationship-advice-guide/articles/his-secret-obsession-review/) covers one of the most popular ones honestly, including what to ignore on its sales page. If you'd rather start with something free, our guide to [His Secret Obsession alternatives](/relationship-advice-guide/articles/his-secret-obsession-alternatives/) compares articles, books, counseling, and other programs.
 
 ## The Bottom Line
