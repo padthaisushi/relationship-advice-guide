@@ -36,7 +36,7 @@ The same words cover very different situations:
 - **He's having doubts.** He isn't sure about the relationship and hasn't worked out how to say so.
 - **He wants to end it.** Some people say "space" because "over" feels too hard.
 
-You may already have a favorite theory, and probably a most-feared one. Try to hold both loosely. Only he knows, and he may not be completely sure himself.
+You may already have a favorite theory, and probably a most-feared one. Try to hold both loosely. Only he knows, and he may not be completely sure himself. If he tends to pull back after every close stretch, not just this once, our guide to [avoidant attachment in relationships](/relationship-advice-guide/articles/avoidant-attachment-in-relationships/) looks at that longer pattern.
 
 ## Your First Response
 

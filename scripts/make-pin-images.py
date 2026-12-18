@@ -111,6 +111,11 @@ SITES = {
                 "Why protest behaviors backfire, and what to ask for instead",
                 "Build security, step by step",
             ),
+            "avoidant-attachment-in-relationships": (
+                "Why He Pulls Away When It Gets Close",
+                "Avoidant attachment: why closeness can feel like pressure",
+                "Understand the pattern",
+            ),
             "long-distance-relationship-tips": (
                 "Long-Distance Relationship Tips That Help",
                 "Agree on a rhythm, plan visits, handle jealousy, and talk about closing the gap",

@@ -69,6 +69,8 @@ If you recognize this, blaming either side doesn't help. What can help:
 - **Agree on small, predictable signals.** For example, he lets you know when he needs an evening to himself, and you agree not to follow up that night.
 - **Look for movement on both sides.** If only you are expected to change, the cycle won't settle.
 
+To understand the other half of this cycle, our guide to [avoidant attachment in relationships](/relationship-advice-guide/articles/avoidant-attachment-in-relationships/) looks at why closeness can feel like pressure to a partner who pulls back.
+
 If he has told you directly that he needs some distance, our guide on [what to do when he says he needs space](/relationship-advice-guide/articles/when-he-says-he-needs-space/) covers that situation step by step.
 
 ## Ask for Reassurance in a Way That Works
